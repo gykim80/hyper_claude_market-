@@ -60,7 +60,7 @@ tags: [tag1, tag2]
   "version": "1.0.0",
   "icon": "LucideIconName",
   "repoUrl": "https://github.com/you/your-repo",
-  "skillUrl": "https://raw.githubusercontent.com/andrewkim-gif/hypercluade_market/main/skills/you/skill-name/SKILL.md",
+  "skillUrl": "https://raw.githubusercontent.com/gykim80/hyper_claude_market-/main/skills/you/skill-name/SKILL.md",
   "downloads": 0,
   "stars": 0,
   "tags": ["tag1", "tag2"],
